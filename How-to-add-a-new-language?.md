@@ -1,8 +1,8 @@
 ## Introduction
 There are two approaches to creating new translations other than official supported languages.
 
-## For Vanilla Game
-### Steps
+## Steps 
+
 1. First, modify [ExtraLanguage.Culture.cs](https://github.com/jjyao88/TMod-ExtraLanguage/blob/main/ExtraLanguage.Culture.cs) to add new CultureID and CustomCulture.
 > For language culture name, please refer to [this page](https://www.alchemysoftware.com/livedocs/ezscript/Topics/Catalyst/Language.htm)
 
@@ -29,6 +29,8 @@ namespace ExtraLanguage
 }
 ```
 
+### For Vanilla Game
+
 2. In the game's main menu, go to `Workshop/Resource Packs` section and click **Open Folder** button.
 
 3. Create a new folder and follow [this guide](https://www.reddit.com/r/Terraria/comments/on6amf/guide_to_creating_languagedialogueword_packs_in) to create the target language pack.
@@ -54,10 +56,13 @@ YourResourcePackName/
 
 5. Done!
 
-## For tModLoader mods
-### Steps
+### For tModLoader mods
+
 1. In the game, change the game language to the one you newly created.
+
 2. Open the mod info, which is the one you want to translate with, and then click **Extract Localization** button.
+
 3. The target mod localization folder will pop up, localize each file.
+
 4. Create a new translation mod, and magic will work!
 > You can refer to [official tModLoader guidance](https://github.com/tModLoader/tModLoader/wiki/Contributing-Localization) on how to create translation mod!

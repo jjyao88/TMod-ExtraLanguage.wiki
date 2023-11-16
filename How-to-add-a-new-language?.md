@@ -1,5 +1,8 @@
-## Steps
+## Introduction
+There are two approaches to creating new translations other than official supported languages.
 
+## For Vanilla Game
+### Steps
 1. First, modify [ExtraLanguage.Culture.cs](https://github.com/jjyao88/TMod-ExtraLanguage/blob/main/ExtraLanguage.Culture.cs) to add new CultureID and CustomCulture.
 > For language culture name, please refer to [this page](https://www.alchemysoftware.com/livedocs/ezscript/Topics/Catalyst/Language.htm)
 
@@ -50,3 +53,11 @@ YourResourcePackName/
 4. Select the new language you just created and enable your language resource pack.
 
 5. Done!
+
+## For tModLoader mods
+### Steps
+1. In the game, change the game language to the one you newly created.
+2. Open the mod info, which is the one you want to translate with, and then click **Extract Localization** button.
+3. The target mod localization folder will pop up, localize each file.
+4. Create a new translation mod, and magic will work!
+> You can refer to [official tModLoader guidance](https://github.com/tModLoader/tModLoader/wiki/Contributing-Localization) on how to create translation mod!
